@@ -6,6 +6,10 @@ vim.g.maplocalleader = " "
 
 local map = vim.keymap.set
 
+-- 复制到系统剪贴板（x/d/c 等删除不再写入）
+map({ "n", "v" }, "y", '"+y', { desc = "复制到系统剪贴板" })
+map({ "n", "v" }, "Y", '"+Y', { desc = "整行复制到系统剪贴板" })
+
 -- 方便的保存和退出
 map("n", "<leader>w", ":w<CR>", { desc = "保存文件" })
 map("n", "<leader>q", ":q<CR>", { desc = "退出" })

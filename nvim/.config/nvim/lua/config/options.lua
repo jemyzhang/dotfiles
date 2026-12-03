@@ -12,8 +12,7 @@ opt.shiftwidth = 2
 opt.expandtab = true
 opt.autoindent = true
 
--- 剪贴板 (与系统剪贴板互通)
-opt.clipboard:append("unnamedplus")
+-- 剪贴板：不自动同步；y/Y 显式写入系统剪贴板（见 keymaps.lua）
 
 -- 搜索
 opt.ignorecase = true
